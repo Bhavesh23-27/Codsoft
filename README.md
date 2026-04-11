@@ -18,12 +18,5 @@ Suggests movies based on user preferences.
 - Tkinter
 - Pandas
 
-### 📷 Demo
-- [Click here to watch Chatbot demo](./Chatbot.mp4)
-
-- [Click here to watch Movie Recommender demo](./Movie_Recommender.mp4)
-
-- [Click here to watch Tic Tac Toe demo](./Tic_Tac_Toe.mp4)
-
 ## 🙌 Author
 Bhavesh Banait
