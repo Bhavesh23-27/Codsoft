@@ -16,7 +16,7 @@ A smart movie recommendation system that suggests movies based on user preferenc
 - Tkinter (GUI)
 
 ### 📷 Demo
-[Click here to watch demo](./MovieRecommender.mp4)
+[Click here to watch demo](./Movie_Recommender.mp4)
 
 ### ▶️ How to Run
 ```bash
